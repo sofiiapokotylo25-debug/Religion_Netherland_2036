@@ -1,0 +1,33 @@
+{
+  "data_file": "data/survey.csv",
+  "country_column": "REPLACE_WITH_CODEBOOK_COLUMN",
+  "country_value": "REPLACE_WITH_NETHERLANDS_CODE",
+  "wave_column": "REPLACE_WITH_WAVE_COLUMN",
+  "wave_years": {
+    "REPLACE_WITH_WAVE_CODE_1": 0,
+    "REPLACE_WITH_WAVE_CODE_2": 0,
+    "REPLACE_WITH_WAVE_CODE_3": 0
+  },
+  "birth_year_column": "REPLACE_WITH_BIRTH_YEAR_COLUMN",
+  "cohort_width": 10,
+  "weight_column": null,
+  "missing_values": ["", "-1", "-2", "-3", "-4", "-5", "97", "98", "99", "997", "998", "999"],
+  "dimensions": {
+    "believing": {
+      "column": "REPLACE_WITH_BELIEF_ITEM_COLUMN",
+      "yes_values": ["REPLACE_WITH_CODEBOOK_VALUE"]
+    },
+    "belonging": {
+      "column": "REPLACE_WITH_AFFILIATION_ITEM_COLUMN",
+      "yes_values": ["REPLACE_WITH_CODEBOOK_VALUE"]
+    },
+    "practice": {
+      "column": "REPLACE_WITH_PRACTICE_ITEM_COLUMN",
+      "yes_values": ["REPLACE_WITH_CODEBOOK_VALUE"]
+    }
+  },
+  "forecast_year": 2036,
+  "bootstrap_repetitions": 500,
+  "random_seed": 2036,
+  "backcast_year": 0
+}
